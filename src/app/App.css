@@ -1,0 +1,164 @@
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 280px minmax(0, 1fr) 300px;
+  background: #f4f5f7;
+  color: #111827;
+}
+
+.app-sidebar,
+.app-inspector {
+  padding: 16px;
+  background: #ffffff;
+  border-color: #e5e7eb;
+}
+
+.app-sidebar {
+  border-right: 1px solid #e5e7eb;
+}
+
+.app-inspector {
+  border-left: 1px solid #e5e7eb;
+}
+
+.app-editor {
+  min-width: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 32px;
+}
+
+.panel {
+  padding: 16px;
+  border: 1px solid #e5e7eb;
+  border-radius: 16px;
+  background: #ffffff;
+  margin-bottom: 16px;
+}
+
+.panel-title {
+  margin: 0 0 8px;
+  font-size: 22px;
+  line-height: 1.2;
+}
+
+.panel-description {
+  margin: 0;
+  color: #6b7280;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.section-title {
+  margin: 0 0 12px;
+  font-size: 16px;
+}
+
+.muted-text {
+  color: #6b7280;
+  font-size: 14px;
+  margin: 0;
+}
+
+.primary-button,
+.secondary-button {
+  width: 100%;
+  min-height: 44px;
+  border: 0;
+  border-radius: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.primary-button {
+  color: #ffffff;
+  background: #111827;
+}
+
+.secondary-button {
+  color: #111827;
+  background: #e5e7eb;
+}
+
+.primary-button:hover {
+  background: #1f2937;
+}
+
+.secondary-button:hover {
+  background: #d1d5db;
+}
+
+.field {
+  display: grid;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 700;
+  color: #374151;
+}
+
+.field select,
+.field input {
+  width: 100%;
+  min-height: 40px;
+  border: 1px solid #d1d5db;
+  border-radius: 10px;
+  padding: 0 10px;
+  background: #ffffff;
+}
+
+.canvas-wrapper {
+  width: min(70vw, 620px);
+  aspect-ratio: 1 / 1;
+  padding: 16px;
+  border-radius: 28px;
+  background: #ffffff;
+  box-shadow: 0 24px 70px rgba(15, 23, 42, 0.12);
+}
+
+.canvas-placeholder {
+  width: 100%;
+  height: 100%;
+  border: 2px dashed #cbd5e1;
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #64748b;
+  font-weight: 700;
+  background:
+    linear-gradient(45deg, #f8fafc 25%, transparent 25%),
+    linear-gradient(-45deg, #f8fafc 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, #f8fafc 75%),
+    linear-gradient(-45deg, transparent 75%, #f8fafc 75%);
+  background-size: 24px 24px;
+  background-position:
+    0 0,
+    0 12px,
+    12px -12px,
+    -12px 0;
+}
+
+@media (max-width: 900px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+    grid-template-rows: auto 1fr auto;
+  }
+
+  .app-sidebar,
+  .app-inspector {
+    border: 0;
+  }
+
+  .app-editor {
+    padding: 16px;
+  }
+
+  .canvas-wrapper {
+    width: min(100%, 520px);
+  }
+}
